@@ -1,2 +1,6 @@
-# Student-Performance-Prediction-Using-Machine-Learning
-Student Performance Prediction
+Requirements :
+pandas
+numpy
+scikit-learn
+streamlit
+joblib
